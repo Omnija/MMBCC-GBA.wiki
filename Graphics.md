@@ -3,8 +3,7 @@
 | Dimensions | Image |
 | --- | ---|
 | 12 x 18 | |
-
->`Player`
+>`Navi`
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
@@ -12,9 +11,9 @@
 | Roll | 72C064 | --- |
 | Gutsman | 72DB84 | --- |
 | Protoman | 72F6A4 |  --- |
-| Kai | 73B4DC | --- |
-| Mary | 73CFDC | --- |
->`Navi`
+| Turboman | 7311C4 | --- |
+| Ring | 732CE4 | --- |
+>`Player`
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
