@@ -1,4 +1,4 @@
-## Dialogue Portraits
+## Select Screen Portraits
 
 | Dimensions | Image |
 | --- | ---|
