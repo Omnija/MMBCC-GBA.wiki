@@ -2,7 +2,7 @@
 
 | Dimensions | Image |
 | --- | ---|
-| 12 x 18 | --- |
+| 12 x 18 | ![megaman 1](https://github.com/Omnija/MMBC-GBA/assets/5616878/619ef79c-3e7b-496c-b621-0330dab0742c) |
 >`Navi`
 
 | Characters | Offsets | Palettes |
@@ -28,7 +28,7 @@
 
 | Dimensions | Image |
 | --- | ---|
-| 5 x 6 | --- |
+| 5 x 6 | ![Megaman 2](https://github.com/Omnija/MMBC-GBA/assets/5616878/e2c2bfe4-d746-4abd-acf9-62e2deabcf14) |
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
@@ -38,7 +38,8 @@
 
 | Dimensions | Image |
 | --- | ---|
-| 16 x 12 | --- |
+| 16 x 12 | ![Lan](https://github.com/Omnija/MMBC-GBA/assets/5616878/05857435-203f-45ea-8efa-33e7ca80b8c5)
+ |
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
