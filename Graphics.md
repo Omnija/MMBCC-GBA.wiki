@@ -30,16 +30,21 @@
 | --- | ---|
 | 5 x 6 | ![Megaman 2](https://github.com/Omnija/MMBC-GBA/assets/5616878/e2c2bfe4-d746-4abd-acf9-62e2deabcf14) |
 
+>`Navi`
+
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
-| NAVI | --- | --- |
 | Megaman | 37B804 | --- |
 | Roll | --- | --- |
 | Gutsman | --- | --- |
 | Protoman | --- | --- |
 | Turboman | --- | --- |
 | Ring | --- | --- |
-| PLAYER | --- | --- |
+
+>`Player`
+
+| Characters | Offsets | Palettes |
+| --- | --- | --- |
 | Lan | --- | --- |
 | Mayl | --- | --- |
 | Dex | --- | --- |
