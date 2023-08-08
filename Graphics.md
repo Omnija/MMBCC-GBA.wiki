@@ -40,19 +40,18 @@
 | Turboman | --- | --- |
 | Ring | --- | --- |
 | PLAYER | --- | --- |
-| Lan | 73487C | --- |
-| Mayl | 73637C | 737E9C |
-| Dex | 737E9C | --- |
-| Chaud | 7399DC |  --- |
-| Kai | 73B4DC | --- |
-| Mary | 73CFDC | --- |
+| Lan | --- | --- |
+| Mayl | --- | --- |
+| Dex | --- | --- |
+| Chaud | --- | --- |
+| Kai | --- | --- |
+| Mary | --- | --- |
 
 ## Slot-In Portraits
 
 | Dimensions | Image |
 | --- | ---|
-| 16 x 12 | ![Lan](https://github.com/Omnija/MMBC-GBA/assets/5616878/05857435-203f-45ea-8efa-33e7ca80b8c5)
- |
+| 16 x 12 | ![Lan](https://github.com/Omnija/MMBC-GBA/assets/5616878/05857435-203f-45ea-8efa-33e7ca80b8c5) |
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
