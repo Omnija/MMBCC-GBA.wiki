@@ -32,12 +32,20 @@
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
+| NAVI | --- | --- |
 | Megaman | 37B804 | --- |
 | Roll | --- | --- |
 | Gutsman | --- | --- |
 | Protoman | --- | --- |
 | Turboman | --- | --- |
 | Ring | --- | --- |
+| PLAYER | --- | --- |
+| Lan | 73487C | --- |
+| Mayl | 73637C | 737E9C |
+| Dex | 737E9C | --- |
+| Chaud | 7399DC |  --- |
+| Kai | 73B4DC | --- |
+| Mary | 73CFDC | --- |
 
 ## Slot-In Portraits
 
