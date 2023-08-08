@@ -33,6 +33,11 @@
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
 | Megaman | 37B804 | --- |
+| Roll | --- | --- |
+| Gutsman | --- | --- |
+| Protoman | --- | --- |
+| Turboman | --- | --- |
+| Ring | --- | --- |
 
 ## Slot-In Portraits
 
