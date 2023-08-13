@@ -12,7 +12,7 @@
 | Gutsman | 72DB84 | --- |
 | Protoman | 72F6A4 |  --- |
 | Turboman | 7311C4 | --- |
-| Ring | 732CE4 | --- |
+| Ring | 732CE4 | 7347E4 |
 >`Player`
 
 | Characters | Offsets | Palettes |
@@ -22,7 +22,7 @@
 | Dex | 737E9C | --- |
 | Chaud | 7399DC |  --- |
 | Kai | 73B4DC | --- |
-| Mary | 73CFDC | --- |
+| Mary | 73CFDC | 73EB1C |
 
 ## Talking Portraits
 
