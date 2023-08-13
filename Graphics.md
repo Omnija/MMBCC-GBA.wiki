@@ -61,8 +61,8 @@
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
 | Lan | 4245FC | --- |
-| Mayl | 425E30 | 427630c |
+| Mayl | 425E30 | 427630 |
 | Dex | 427664 | --- |
 | Chaud | 428E98 |  --- |
 | Kai | 42A6CC | --- |
-| Mary | 42BF00 | --- |
+| Mary | 42BF00 | 42D700 |
