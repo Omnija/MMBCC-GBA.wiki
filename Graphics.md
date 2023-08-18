@@ -22,7 +22,7 @@
 | Dex | 737E9C | --- |
 | Chaud | 7399DC |  --- |
 | Kai | 73B4DC | --- |
-| Mary | 73CFDC | 73EB1C |
+| Mary | 73D01C | 73EB1C |
 
 ## Talking Portraits
 
