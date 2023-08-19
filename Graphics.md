@@ -82,4 +82,4 @@
 | Gutsman | --- | --- |
 | Protoman | --- | --- |
 | Turboman | --- | --- |
-| Ring | --- | --- |
+| Ring | 36D758 | 36DE58 |
