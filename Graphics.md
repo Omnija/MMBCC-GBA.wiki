@@ -66,3 +66,20 @@
 | Chaud | 428E98 |  --- |
 | Kai | 42A6CC | --- |
 | Mary | 42BF00 | 42D700 |
+
+## Character Chips
+
+| Dimensions | Image |
+| --- | ---|
+| 8 x 7 | ![megaman chip](https://github.com/Omnija/MMBCC-GBA/assets/5616878/a5526c33-d541-4d69-a13a-09e5fe761408) |
+
+>`Navi`
+
+| Characters | Offsets | Palettes |
+| --- | --- | --- |
+| Megaman | 36B218 | --- |
+| Roll | 36BA18 | 36C118 |
+| Gutsman | --- | --- |
+| Protoman | --- | --- |
+| Turboman | --- | --- |
+| Ring | --- | --- |
