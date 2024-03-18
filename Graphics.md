@@ -11,7 +11,7 @@
 | Roll | 72C064 | 72DB64 |
 | Gutsman | 72DB84 | --- |
 | Protoman | 72F6A4 |  --- |
-| Turboman | 7311C4 | --- |
+| Turboman | 7311C4 | 732CC4 |
 | Ring | 732CE4 | 7347E4 |
 >`Player`
 
@@ -21,7 +21,7 @@
 | Mayl | 73637C | 737E9C |
 | Dex | 737E9C | --- |
 | Chaud | 7399DC |  --- |
-| Kai | 73B4DC | --- |
+| Kai | 73B4DC | 73CFFC |
 | Mary | 73D01C | 73EB1C |
 
 ## Talking Portraits
