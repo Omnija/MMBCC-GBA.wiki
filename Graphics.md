@@ -2,25 +2,25 @@
 
 | Dimensions | Image |
 | --- | ---|
-| 12 x 18 | ![megaman 1](https://github.com/Omnija/MMBC-GBA/assets/5616878/619ef79c-3e7b-496c-b621-0330dab0742c) |
+| 12 x 18 | ![Megaman](https://github.com/Omnija/MMBCC-GBA/assets/5616878/5971c419-ed50-4d09-8ed9-068cf91b1866) |
 >`Navi`
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
-| Megaman | 72A524 | --- |
+| Megaman | 72A524 | 72C044 |
 | Roll | 72C064 | 72DB64 |
-| Gutsman | 72DB84 | --- |
-| Protoman | 72F6A4 |  --- |
+| Gutsman | 72DB84 | 72F684 |
+| Protoman | 72F6A4 |  7311A4 |
 | Turboman | 7311C4 | 732CC4 |
 | Ring | 732CE4 | 7347E4 |
 >`Player`
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
-| Lan | 73487C | --- |
+| Lan | 73487C | 73637C |
 | Mayl | 73637C | 737E9C |
-| Dex | 737E9C | --- |
-| Chaud | 7399DC |  --- |
+| Dex | 737E9C | 7399BC |
+| Chaud | 7399DC |  73B4DC |
 | Kai | 73B4DC | 73CFFC |
 | Mary | 73D01C | 73EB1C |
 
