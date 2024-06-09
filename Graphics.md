@@ -35,22 +35,22 @@
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
 | Megaman | 37B804 | --- |
-| Roll | --- | --- |
+| Roll | 37BE24 | 37C4A4 |
 | Gutsman | --- | --- |
 | Protoman | --- | --- |
 | Turboman | --- | --- |
-| Ring | --- | --- |
+| Ring | 37D664 | --- |
 
 >`Player`
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
-| Lan | --- | --- |
-| Mayl | --- | --- |
-| Dex | --- | --- |
-| Chaud | --- | --- |
-| Kai | --- | --- |
-| Mary | --- | --- |
+| Lan | 38ADC4 | --- |
+| Mayl | 38B3A4 | --- |
+| Dex | 38B984 | --- |
+| Chaud | 38C0E4 | --- |
+| Kai | 38C604 | --- |
+| Mary | 38CC64 | --- |
 
 ## Slot-In Portraits
 
