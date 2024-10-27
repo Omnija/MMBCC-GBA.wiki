@@ -15,3 +15,6 @@ To-do
 | Chaud | --- |  --- |
 | Kai | --- | --- |
 | Mary | 640A58 | --- |
+
+## Battle Sprites
+>`Navi`
