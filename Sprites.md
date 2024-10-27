@@ -25,7 +25,7 @@ To-do
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
-| Megaman | 0044D3F0 | --- |
+| Megaman | 44D3F0 | --- |
 | Roll | 44F3B8 | 5839D0 |
 | Gutsman | --- | --- |
 | Protoman | --- | --- |
