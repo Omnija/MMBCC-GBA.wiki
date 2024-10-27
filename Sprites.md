@@ -17,4 +17,22 @@ To-do
 | Mary | 640A58 | --- |
 
 ## Battle Sprites
+
+| Dimensions | Image |
+| --- | ---|
+| ? x ? | --- |
 >`Navi`
+
+| Characters | Offsets | Palettes |
+| --- | --- | --- |
+| Megaman | 0044D3F0 | --- |
+| Roll | 44F3B8 | 5839D0 |
+| Gutsman | --- | --- |
+| Protoman | --- | --- |
+| Turboman | --- | --- |
+| Ring | 4769A4 | 4771C4 |
+
+>`Other Navi`
+| Characters | Offsets | Palettes |
+| --- | --- | --- |
+| ? | --- | --- |
