@@ -33,6 +33,7 @@ To-do
 | Ring | 4769A4 | 4771C4 |
 
 >`Other Navi`
+
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
 | ? | --- | --- |
