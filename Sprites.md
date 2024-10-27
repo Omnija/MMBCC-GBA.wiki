@@ -4,12 +4,12 @@ To-do
 
 | Dimensions | Image |
 | --- | ---|
-| 4 x 5 | ![Megaman](https://github.com/Omnija/MMBCC-GBA/assets/5616878/5971c419-ed50-4d09-8ed9-068cf91b1866) |
+| 4 x 5 | ![mary](https://github.com/user-attachments/assets/8d3bad2d-82fd-4d45-abb5-c0741398d82b)|
 >`Player`
 
 | Characters | Offsets | Palettes |
 | --- | --- | --- |
-| Lan | --- | --- |
+| Lan | 5BBF30 | --- |
 | Mayl | --- | --- |
 | Dex | --- | --- |
 | Chaud | --- |  --- |
