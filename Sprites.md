@@ -1,4 +1,4 @@
-## Overworld Sprites
+## Overworld
 
 | Dimensions | Image |
 | --- | ---|
@@ -14,7 +14,7 @@
 | Kai | --- | --- |
 | Mary | 640A58 | --- |
 
-## Battle Sprites
+## Battle Animations
 
 | Dimensions | Image |
 | --- | ---|
