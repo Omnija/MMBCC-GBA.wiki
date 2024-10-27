@@ -20,7 +20,7 @@ To-do
 
 | Dimensions | Image |
 | --- | ---|
-| ? x ? | --- |
+| 8 x ? | --- |
 >`Navi`
 
 | Characters | Offsets | Palettes |
