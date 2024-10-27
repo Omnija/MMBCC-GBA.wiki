@@ -1,5 +1,3 @@
-To-do
-
 ## Overworld Sprites
 
 | Dimensions | Image |
